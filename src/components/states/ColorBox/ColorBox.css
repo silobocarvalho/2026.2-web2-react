@@ -1,0 +1,13 @@
+.colorBox{
+    background-color: blue;
+    width: 20%;
+    height: 20%;
+}
+
+.colorboxgrid{
+    width: 800px;
+    height: 800px;
+    border: 5px solid black;
+    display: flex;
+    flex-wrap: wrap;
+}

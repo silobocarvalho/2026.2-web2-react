@@ -1,0 +1,9 @@
+.completed{
+    color:rgb(206, 202, 202);
+    text-decoration: line-through;
+    opacity: 0.3;
+}
+
+*{
+    color: red;
+}
