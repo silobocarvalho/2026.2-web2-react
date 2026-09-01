@@ -8,6 +8,9 @@ import ShoppingListItem, { type ListItem } from './components/ShoppingCart/Shopp
 import ContadorSemStates from './components/states/ContadorSemStates.tsx';
 import HappyFace from './components/states/HappyFace.tsx';
 import ColorBox from './components/states/ColorBox/ColorBox.tsx';
+import ColorBoxGrid from './components/states/ColorBox/ColorBoxGrid.tsx';
+import UserExample from './components/states/UserExample.tsx';
+import Emojies from './components/states/EmojiesGame/Emojies.tsx';
 
 
 
@@ -45,7 +48,11 @@ function App() {
 
         <HappyFace />
         
-        <ColorBox />
+        <ColorBoxGrid />
+
+        <UserExample />
+
+        <Emojies />
 
         <br /><br /><br /><br /><br /><br /><br /><br />
     </>

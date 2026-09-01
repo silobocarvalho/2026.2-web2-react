@@ -2,6 +2,7 @@ import "./ColorBox.css"
 export default function ColorBox(){
 
     function changeColor(event: React.MouseEvent<HTMLDivElement>){
+        console.log("change color")
         event.currentTarget.style.backgroundColor = getRandomRGB();
     }
 
